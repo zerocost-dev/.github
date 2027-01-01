@@ -12,10 +12,26 @@ A recurring goal is a plain `pip install`: [mermaidx](https://github.com/zerocos
 
 ![C, C++, Python, Rust, CMake, GitHub Actions](https://skillicons.dev/icons?i=c,cpp,python,rust,cmake,githubactions)
 
+## ⭐ Flagship: [connective](https://github.com/zerocost-dev/connective)
+
+**Reproducible C++ dependencies and builds, shared through PyPI or Git.** Python-powered, Python-optional.
+
+- Declare a dependency once; what was resolved is recorded in `connective.lock`.
+- With a vendored resolver, consumers can build from Git or system packages without Python.
+- Keeps one version across C++, Python and Cargo files.
+
+```bash
+pip install connective
+connective init
+```
+
+Used by [httpp](https://github.com/zerocost-dev/httpp), [libgsp](https://github.com/zerocost-dev/libgsp), [libstb](https://github.com/zerocost-dev/libstb), [liburlparser](https://github.com/zerocost-dev/liburlparser), [mbedtls-python](https://github.com/zerocost-dev/mbedtls-python), [novasvg](https://github.com/zerocost-dev/novasvg).
+
 ## Which one do you need?
 
 | I want to… | Try |
 |---|---|
+| manage C++ dependencies with a lock file | `pip install connective` |
 | turn Mermaid text into an image | `pip install mermaidx` |
 | render or rasterize SVG | `pip install novasvg` |
 | process XML | `pip install pygixml` |
