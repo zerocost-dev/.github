@@ -27,6 +27,15 @@ connective init
 
 Used by [httpp](https://github.com/zerocost-dev/httpp), [libgsp](https://github.com/zerocost-dev/libgsp), [libstb](https://github.com/zerocost-dev/libstb), [liburlparser](https://github.com/zerocost-dev/liburlparser), [mbedtls-python](https://github.com/zerocost-dev/mbedtls-python), [novasvg](https://github.com/zerocost-dev/novasvg).
 
+## Highlights
+
+<p align="center">
+  <a href="https://github.com/zerocost-dev/connective"><img src="https://github-stats-extended.vercel.app/api/pin?username=zerocost-dev&repo=connective&theme=transparent" width="400" alt="connective"></a>
+  <a href="https://github.com/zerocost-dev/mermaidx"><img src="https://github-stats-extended.vercel.app/api/pin?username=zerocost-dev&repo=mermaidx&theme=transparent" width="400" alt="mermaidx"></a>
+  <a href="https://github.com/zerocost-dev/pygixml"><img src="https://github-stats-extended.vercel.app/api/pin?username=zerocost-dev&repo=pygixml&theme=transparent" width="400" alt="pygixml"></a>
+  <a href="https://github.com/zerocost-dev/ctoon"><img src="https://github-stats-extended.vercel.app/api/pin?username=zerocost-dev&repo=ctoon&theme=transparent" width="400" alt="ctoon"></a>
+</p>
+
 ## Which one do you need?
 
 | I want to… | Try |
