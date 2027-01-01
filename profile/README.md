@@ -2,6 +2,8 @@
 
 C++ and Python libraries and developer tools.
 
+🌐 **Website:** [zerocost-dev.github.io](https://zerocost-dev.github.io)
+
 A recurring goal is a plain `pip install`: [mermaidx](https://github.com/zerocost-dev/mermaidx), [mmdr](https://github.com/zerocost-dev/mmdr), [libstb](https://github.com/zerocost-dev/libstb), [libspeech](https://github.com/zerocost-dev/libspeech), [httpp](https://github.com/zerocost-dev/httpp) and [phasma](https://github.com/zerocost-dev/phasma) need no system packages to be installed first.
 
 ## Diagrams and graphics
